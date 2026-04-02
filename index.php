@@ -108,7 +108,7 @@
           Crafted for schools that believe assessments should be innovative, inspiring, insightful, and impactful to foster excellence and celebrate individual potential.
         </p>
 
-        <div class="hero-button-registration d-none d-md-flex justify-content-center">
+        <div class="hero-button-registration d-none d-md-flex justify-content-start">
         <a href="/app/register-your-school" class="btn-get-started text-center">
           <i class="fa fa-building-o" aria-hidden="true"></i> School Registration
         </a>
